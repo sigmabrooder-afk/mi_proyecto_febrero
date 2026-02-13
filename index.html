@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi persona especial</title>
+    <script >alert("Esta targeta esta echa por alguien de 5tobaco")</script> 
+    
+ <!--osea estiven -->
+    <style>
+        body {
+            background: #ffe4e1;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Georgia', serif;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .envelope {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 350px;
+            position: relative;
+        }
+
+        .heart {
+            background-color: #ff4d6d;
+            display: inline-block;
+            height: 50px;
+            margin: 20px;
+            position: relative;
+            top: 0;
+            transform: rotate(-45deg);
+            width: 50px;
+            animation: beat .8s infinite;
+        }
+
+        .heart:before, .heart:after {
+            content: "";
+            background-color: #ff4d6d;
+            border-radius: 50%;
+            height: 50px;
+            position: absolute;
+            width: 50px;
+        }
+
+        .heart:before { top: -25px; left: 0; }
+        .heart:after { left: 25px; top: 0; }
+
+        @keyframes beat {
+            0% { transform: scale(1) rotate(-45deg); }
+            50% { transform: scale(1.2) rotate(-45deg); }
+            100% { transform: scale(1) rotate(-45deg); }
+        }
+
+        h2 { color: #ff4d6d; margin-bottom: 10px; }
+        p { color: #555; line-height: 1.6; font-style: italic; }
+        
+        .footer { font-size: 0.8em; color: #aaa; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <div class="envelope">
+        <div class="heart"></div>
+        <h2></h2>
+<p>"No sé si será tu pelo, si será tu boca, si serán tus ojos... </p> 
+<p> o son las tres cosas que me han vuelto loco. No sé qué decirte,</p> 
+<p>no sé cómo hablarte, ni cómo explicarte las cosas tan raras que siento al mirarte."</p>
+        <div class="footer">att a una persona que le encantas mucho </div>
+    </div>
+
+</body>
+</html>
